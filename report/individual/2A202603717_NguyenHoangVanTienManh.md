@@ -6,7 +6,7 @@
 - MSSV: 2A202603717
 - Lớp: L3
 - Repo bài nộp: https://github.com/nhvtmanh/K5-L3L4-Track2-DAY18-NguyenHoangVanTienManh-2A202603717-Data-Pipelines.git
-- Commit được nộp:
+- Commit được nộp: d37dcc0f5ec7a0592afd8622a89a91d1512fcc27
 - Python: Python 3.14.8
 - Hệ điều hành: Windows-11-10.0.22631-SP0
 - Phiên bản dependency thực tế:
